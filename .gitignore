@@ -1,0 +1,19 @@
+# build output (the .prx is published as a GitHub release)
+*.o
+*.elf
+*.prx
+exports.c
+
+# PC test binary
+host_test
+test/host_test
+
+# BatterySteve logs and files the plugin writes
+score*.txt
+learn_*.dat
+sessions_*.csv
+sessions_*.tmp
+
+# macOS
+.DS_Store
+._*
