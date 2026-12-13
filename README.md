@@ -10,13 +10,16 @@ and the time estimate can be off by a factor of two. BattFix replaces both
 values system-wide (XMB, games, homebrew) with ones based on how your battery
 really discharged.
 
-Example from the battery this was written for (runtime 3 h 43 min):
+Example from the battery this was written for. A full BatterySteve run lasted
+3 h 43 min, so that is what 100% really means for it:
 
-| PSP shows | Really left | BattFix shows |
-|---|---|---|
-| 75%, 5 h 19 min | 85%, 3 h 11 min | 85%, 3 h 10 min |
-| 50%, 3 h 30 min | 65%, 2 h 25 min | 65%, 2 h 24 min |
-| 20%, 1 h 13 min | 19%, 43 min | 19%, 41 min |
+| PSP shows without BattFix | BattFix shows instead |
+|---|---|
+| 75%, 5 h 19 min | 85%, 3 h 11 min |
+| 50%, 3 h 30 min | 65%, 2 h 25 min |
+| 20%, 1 h 13 min | 19%, 43 min |
+
+The right column is what was really left at that point of the logged run.
 
 ## Requirements
 
