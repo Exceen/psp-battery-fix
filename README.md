@@ -15,6 +15,7 @@ Example from the battery this was written for. A full BatterySteve run lasted
 
 | PSP shows without BattFix | BattFix shows instead |
 |---|---|
+| 100%, 7 h 20 min | 100%, 3 h 43 min |
 | 75%, 5 h 19 min | 85%, 3 h 11 min |
 | 50%, 3 h 30 min | 65%, 2 h 25 min |
 | 20%, 1 h 13 min | 19%, 43 min |
